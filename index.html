@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>MEXO Invitation</title>
+<meta name="description" content="Join the MEXO community and start your journey.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="You Are Invited to MEXO">
+<meta property="og:description" content="Join the MEXO community. Earn 500 coins for every successful referral!">
+<meta property="og:image" content="https://imgbasket.com/i/vOOuhq4Qxha73zAlbNDtEQ.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MEXO Invitation">
+<meta name="twitter:image" content="https://imgbasket.com/i/vOOuhq4Qxha73zAlbNDtEQ.png">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: #080e1c;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  max-width: 580px;
+  margin: auto;
+  padding: 25px;
+  border: 1px solid #c99a35;
+  border-radius: 25px;
+  background: linear-gradient(160deg,#172139,#080e1c);
+}
+
+.poster {
+  width: 100%;
+  border-radius: 15px;
+  display: block;
+}
+
+h1 {
+  color: #f5ce66;
+  font-size: 32px;
+  margin-top: 30px;
+}
+
+p {
+  color: #d7dce8;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.reward {
+  color: #f5ce66;
+  font-weight: bold;
+  margin: 22px 0;
+}
+
+.join {
+  display: block;
+  margin: 25px auto 10px;
+  padding: 17px 25px;
+  max-width: 300px;
+  background: linear-gradient(90deg,#f5c34f,#d79520);
+  color: #101522;
+  font-size: 19px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+.footer {
+  margin-top: 25px;
+  color: #8993a8;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<img class="poster"
+src="https://imgbasket.com/i/vOOuhq4Qxha73zAlbNDtEQ.png"
+alt="MEXO Invitation">
+
+<h1>YOU ARE INVITED</h1>
+
+<p>
+Join the MEXO community and start your journey.
+</p>
+
+<div class="reward">
+Invite Friends • Earn 500 Coins for Each Successful Referral
+</div>
+
+<a class="join" id="joinButton" href="https://t.me/mexoairdrop_bot">
+JOIN MEXO
+</a>
+
+<div class="footer">
+MEXO — Native Utility Token Ecosystem
+</div>
+
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const ref = params.get("ref");
+
+if (ref && /^\d+$/.test(ref)) {
+  document.getElementById("joinButton").href =
+    "https://t.me/mexoairdrop_bot?start=ref_" + ref;
+}
+</script>
+
+</body>
+</html>
